@@ -1,0 +1,11 @@
+# Mixed IOC wordlist example
+8.8.8.8
+1.2.3.4
+example.com
+evil[.]example
+hxxp[:]//evil[.]example/payload.exe
+http://bad.example/test.exe
+d41d8cd98f00b204e9800998ecf8427e
+44d88612fea8a8f36de82e1278abb02f
+3395856ce81f2b7382dee72602f798b642f14140
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f

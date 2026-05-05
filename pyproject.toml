@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-ioc-db"
+version = "0.1.0"
+description = "A lightweight local IOC SQLite database with public feed ingestion and wordlist matching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name" }
+]
+keywords = ["cti", "ioc", "threat-intelligence", "sqlite", "dfir", "security"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+dependencies = [
+  "requests>=2.31.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/your-user/local-ioc-db"
+Repository = "https://github.com/your-user/local-ioc-db"
+Issues = "https://github.com/your-user/local-ioc-db/issues"
+
+[project.scripts]
+iocdb = "local_ioc_db.iocdb:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["local_ioc_db*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = []
